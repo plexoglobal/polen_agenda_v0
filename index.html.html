@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polen · Calendário Estratégico 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --cream:        #F5F0E8;
+  --cream-warm:   #EDE6D6;
+  --sage:         #8B9E7E;
+  --sage-light:   #A8BC9B;
+  --sage-deep:    #6B7E5E;
+  --ink:          #2C2C2A;
+  --ink-mid:      #5C5C58;
+  --ink-soft:     #8C8C86;
+  --border:       rgba(139,158,126,0.2);
+  --border-mid:   rgba(139,158,126,0.38);
+  --glass:        rgba(245,240,232,0.7);
+  --display:      'Cormorant Garamond', Georgia, serif;
+  --body:         -apple-system, 'SF Pro Display', 'Helvetica Neue', sans-serif;
+  --mono:         'IBM Plex Mono', monospace;
+  --c-beauty:     #8B9E7E;
+  --c-beauty-bg:  rgba(139,158,126,0.09);
+  --c-beauty-bd:  rgba(139,158,126,0.28);
+  --c-ecomm:      #9E7E6B;
+  --c-ecomm-bg:   rgba(158,126,107,0.09);
+  --c-ecomm-bd:   rgba(158,126,107,0.28);
+  --c-ingred:     #7E8F9E;
+  --c-ingred-bg:  rgba(126,143,158,0.09);
+  --c-ingred-bd:  rgba(126,143,158,0.28);
+}
+
+html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+
+body {
+  font-family: var(--body);
+  background: var(--cream);
+  background-image:
+    radial-gradient(ellipse at 10% 0%,   rgba(168,188,155,0.3)  0%, transparent 50%),
+    radial-gradient(ellipse at 90% 90%,  rgba(237,230,214,0.5)  0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%,  rgba(245,240,232,1)    0%, transparent 100%);
+  background-attachment: fixed;
+  color: var(--ink);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+.site-header {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 40px 32px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  opacity: 0;
+  animation: riseIn .6s .05s ease forwards;
+}
+
+.logo { display: flex; flex-direction: column; gap: 3px; }
+.logo-name {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 26px;
+  letter-spacing: .04em;
+  line-height: 1;
+  color: var(--ink);
+}
+.logo-sub {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.ig-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ink);
+  color: var(--cream);
+  border: none;
+  border-radius: 100px;
+  padding: 9px 18px 9px 14px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .2s, transform .18s;
+  white-space: nowrap;
+}
+.ig-btn:hover { background: var(--ink-mid); transform: translateY(-1px); }
+.ig-btn svg { flex-shrink: 0; }
+
+/* HERO */
+.hero {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 52px 32px 0;
+  opacity: 0;
+  animation: riseIn .6s .15s ease forwards;
+}
+
+.hero-eyebrow {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--sage);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.hero-eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 24px; height: 1px;
+  background: var(--sage);
+}
+
+.hero h1 {
+  font-family: var(--display);
+  font-weight: 300;
+  font-size: clamp(40px, 7vw, 76px);
+  line-height: 1.04;
+  letter-spacing: -.01em;
+  color: var(--ink);
+  max-width: 640px;
+}
+.hero h1 em { font-style: italic; color: var(--sage); }
+
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.meta-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(245,240,232,0.7);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  padding: 7px 16px;
+  backdrop-filter: blur(12px);
+}
+.meta-pill .num {
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.meta-pill .lbl {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+/* MONTH RAIL */
+.rail-wrap {
+  max-width: 1160px;
+  margin: 52px auto 0;
+  padding: 0 32px;
+  opacity: 0;
+  animation: riseIn .6s .25s ease forwards;
+}
+
+.rail-label {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 14px;
+}
+
+.rail {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  scrollbar-width: none;
+}
+.rail::-webkit-scrollbar { display: none; }
+
+.month-btn {
+  flex: 1;
+  min-width: 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 6px;
+  background: rgba(245,240,232,0.5);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all .22s ease;
+  white-space: nowrap;
+}
+.month-btn:hover:not(.empty) {
+  background: rgba(245,240,232,0.9);
+  border-color: var(--border-mid);
+  transform: translateY(-2px);
+}
+.month-btn.active {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.month-btn.empty { opacity: .3; cursor: default; pointer-events: none; }
+
+.month-abbr {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  transition: color .22s;
+}
+.month-btn.active .month-abbr { color: rgba(245,240,232,.55); }
+
+.month-pip-row {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  min-height: 10px;
+}
+.pip {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.pip.beauty { background: var(--c-beauty); }
+.pip.ecomm  { background: var(--c-ecomm);  }
+.pip.ingred { background: var(--c-ingred); }
+.month-btn.active .pip { filter: brightness(1.6); }
+
+.legend-row {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.leg {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.legdot { width: 7px; height: 7px; border-radius: 50%; }
+
+/* FILTER BAR */
+.filter-wrap {
+  max-width: 1160px;
+  margin: 28px auto 0;
+  padding: 0 32px;
+  opacity: 0;
+  animation: riseIn .6s .32s ease forwards;
+}
+.filter-row { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.flt {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  border-radius: 100px;
+  padding: 8px 18px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: all .2s ease;
+  user-select: none;
+}
+.flt:hover { border-color: var(--border-mid); color: var(--ink-mid); }
+.flt.active { background: var(--ink); border-color: var(--ink); color: var(--cream); }
+.flt.active.beauty { background: var(--c-beauty); border-color: var(--c-beauty); }
+.flt.active.ecomm  { background: var(--c-ecomm);  border-color: var(--c-ecomm);  }
+.flt.active.ingred { background: var(--c-ingred); border-color: var(--c-ingred); }
+
+/* GRID */
+.grid-wrap {
+  max-width: 1160px;
+  margin: 32px auto 0;
+  padding: 0 32px 96px;
+}
+.grid-count {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 20px;
+}
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+/* EVENT CARD */
+.ecard {
+  position: relative;
+  background: var(--glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px 22px 20px;
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow: 0 2px 16px rgba(44,44,42,.05), inset 0 1px 0 rgba(255,255,255,.55);
+  transition: transform .25s cubic-bezier(.34,1.56,.64,1), box-shadow .25s ease, border-color .2s;
+  opacity: 0;
+  transform: translateY(20px);
+}
+.ecard.in {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity .45s ease, transform .45s ease, box-shadow .25s ease, border-color .2s, transform .25s cubic-bezier(.34,1.56,.64,1);
+}
+.ecard:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: 0 14px 44px rgba(44,44,42,.10), 0 2px 8px rgba(44,44,42,.05), inset 0 1px 0 rgba(255,255,255,.8);
+  border-color: var(--border-mid);
+}
+
+.ecard::before {
+  content: '';
+  position: absolute;
+  top: 18px; bottom: 18px; left: 0;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  transition: top .25s, bottom .25s;
+}
+.ecard:hover::before { top: 10px; bottom: 10px; }
+.ecard.beauty::before { background: linear-gradient(180deg, var(--c-beauty), var(--sage-light)); }
+.ecard.ecomm::before  { background: linear-gradient(180deg, var(--c-ecomm), #C4A48F); }
+.ecard.ingred::before { background: linear-gradient(180deg, var(--c-ingred), #9BB0C4); }
+
+.card-date-block {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin-bottom: 14px;
+}
+.card-day {
+  font-family: var(--mono);
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--ink);
+  letter-spacing: -.02em;
+}
+.card-month-year {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  line-height: 1.4;
+  white-space: pre-line;
+}
+.card-name {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 1.2;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.card-venue-line {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: .06em;
+  color: var(--ink-soft);
+  margin-bottom: 14px;
+}
+.venue-dot { width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; }
+.beauty .venue-dot { background: var(--c-beauty); }
+.ecomm  .venue-dot { background: var(--c-ecomm);  }
+.ingred .venue-dot { background: var(--c-ingred); }
+
+.card-tags { display: flex; gap: 5px; flex-wrap: wrap; }
+.ctag {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  padding: 4px 8px;
+  border: 1px solid;
+  line-height: 1;
+}
+.ecard.beauty .ctag { color: var(--sage-deep); background: var(--c-beauty-bg); border-color: var(--c-beauty-bd); }
+.ecard.ecomm  .ctag { color: #7A4F36;         background: var(--c-ecomm-bg);  border-color: var(--c-ecomm-bd);  }
+.ecard.ingred .ctag { color: #3D5A6E;         background: var(--c-ingred-bg); border-color: var(--c-ingred-bd); }
+
+.card-hint {
+  position: absolute;
+  bottom: 16px; right: 18px;
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity .2s, transform .2s;
+}
+.ecard:hover .card-hint { opacity: 1; transform: translateX(0); }
+
+/* EMPTY */
+.empty {
+  display: none;
+  text-align: center;
+  padding: 56px 24px;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 22px;
+  color: var(--ink-soft);
+}
+
+/* MODAL SHEET */
+.overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(44,44,42,.35);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 200;
+  align-items: flex-end;
+  justify-content: center;
+}
+.overlay.open { display: flex; animation: fadeIn .2s ease; }
+
+.sheet {
+  width: 100%;
+  max-width: 540px;
+  background: rgba(248,244,238,.97);
+  backdrop-filter: blur(32px);
+  border-radius: 24px 24px 0 0;
+  padding: 12px 28px 40px;
+  box-shadow: 0 -12px 60px rgba(44,44,42,.14);
+  animation: sheetUp .3s cubic-bezier(.34,1.56,.64,1) forwards;
+  position: relative;
+  max-height: 88vh;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+.sheet::-webkit-scrollbar { display: none; }
+
+@media (min-width: 600px) {
+  .overlay { align-items: center; padding: 24px; }
+  .sheet {
+    border-radius: 22px;
+    max-height: 82vh;
+    animation: modalPop .28s cubic-bezier(.34,1.56,.64,1) forwards;
+  }
+}
+
+.sheet-handle {
+  width: 40px; height: 4px;
+  background: rgba(139,158,126,.25);
+  border-radius: 2px;
+  margin: 0 auto 22px;
+}
+.sheet-close {
+  position: absolute;
+  top: 18px; right: 20px;
+  width: 30px; height: 30px;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(139,158,126,.1);
+  border: none; border-radius: 50%;
+  cursor: pointer;
+  color: var(--ink-soft);
+  font-size: 14px;
+  transition: background .2s;
+}
+.sheet-close:hover { background: rgba(139,158,126,.2); }
+
+.sheet-cat {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.beauty .sheet-cat { color: var(--c-beauty); }
+.ecomm  .sheet-cat { color: var(--c-ecomm);  }
+.ingred .sheet-cat { color: var(--c-ingred); }
+
+.sheet-title {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1.15;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.sheet-date {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .08em;
+  color: var(--ink-soft);
+  margin-bottom: 4px;
+}
+.sheet-venue {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .07em;
+  color: var(--ink-soft);
+  margin-bottom: 22px;
+  display: flex; align-items: center; gap: 6px;
+}
+.sheet-venue::before { content: '◎'; font-size: 11px; }
+.beauty .sheet-venue::before { color: var(--c-beauty); }
+.ecomm  .sheet-venue::before { color: var(--c-ecomm);  }
+.ingred .sheet-venue::before { color: var(--c-ingred); }
+
+.info-block {
+  background: rgba(245,240,232,.7);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 10px;
+}
+.info-lbl {
+  font-family: var(--mono);
+  font-size: 8.5px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 8px;
+}
+.info-txt {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink-mid);
+}
+.sheet-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  background: var(--ink);
+  color: var(--cream);
+  border: none;
+  border-radius: 100px;
+  padding: 11px 22px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .2s, transform .18s;
+}
+.sheet-cta:hover { background: var(--ink-mid); transform: translateY(-1px); }
+
+/* ANIMATIONS */
+@keyframes riseIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; } to { opacity: 1; }
+}
+@keyframes sheetUp {
+  from { opacity: 0; transform: translateY(60px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes modalPop {
+  from { opacity: 0; transform: scale(.94) translateY(16px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .events-grid { grid-template-columns: repeat(2,1fr); }
+}
+@media (max-width: 580px) {
+  .site-header { padding: 24px 20px 0; }
+  .ig-btn span { display: none; }
+  .ig-btn { padding: 9px 12px; }
+  .hero { padding: 36px 20px 0; }
+  .rail-wrap, .filter-wrap, .grid-wrap { padding-left: 20px; padding-right: 20px; }
+  .grid-wrap { padding-bottom: 60px; }
+  .events-grid { grid-template-columns: 1fr; gap: 12px; }
+  .hero h1 { font-size: 38px; }
+  .month-btn { min-width: 46px; padding: 11px 4px; }
+  .month-abbr { font-size: 8px; }
+  .card-day { font-size: 26px; }
+  .sheet { padding: 12px 20px 36px; }
+  .sheet-title { font-size: 24px; }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">
+    <span class="logo-name">Polen</span>
+    <span class="logo-sub">growth operator · wellness d2c</span>
+  </div>
+  <a class="ig-btn" href="https://www.instagram.com/wellnesspolen/" target="_blank" rel="noopener">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/>
+    </svg>
+    <span>@wellnesspolen</span>
+  </a>
+</header>
+
+<div class="hero">
+  <div class="hero-eyebrow">Sao Paulo · 2026</div>
+  <h1>Eventos de <em>beleza</em><br>e ecomm<br>que valem a pena.</h1>
+  <div class="hero-meta">
+    <div class="meta-pill">
+      <span class="num">08</span>
+      <span class="lbl">eventos mapeados</span>
+    </div>
+    <div class="meta-pill">
+      <span class="num">03</span>
+      <span class="lbl">categorias</span>
+    </div>
+    <div class="meta-pill">
+      <span class="num">SP</span>
+      <span class="lbl">todos em São Paulo</span>
+    </div>
+  </div>
+</div>
+
+<div class="rail-wrap">
+  <p class="rail-label">Filtrar por mes</p>
+  <div class="rail" id="monthRail"></div>
+  <div class="legend-row">
+    <div class="leg"><div class="legdot" style="background:var(--c-beauty)"></div>Beleza e Estetica</div>
+    <div class="leg"><div class="legdot" style="background:var(--c-ecomm)"></div>E-commerce e Marketplace</div>
+    <div class="leg"><div class="legdot" style="background:var(--c-ingred)"></div>Ingredientes e P&amp;D</div>
+  </div>
+</div>
+
+<div class="filter-wrap">
+  <div class="filter-row">
+    <button class="flt active" data-cat="all">Todos</button>
+    <button class="flt beauty" data-cat="beauty">Beleza e Estetica</button>
+    <button class="flt ecomm"  data-cat="ecomm">E-commerce</button>
+    <button class="flt ingred" data-cat="ingred">Ingredientes e P&amp;D</button>
+  </div>
+</div>
+
+<div class="grid-wrap">
+  <p class="grid-count" id="gridCount"></p>
+  <div class="events-grid" id="eventsGrid"></div>
+  <p class="empty" id="emptyMsg">Nenhum evento nesta selecao.</p>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="sheet" id="sheet">
+    <div class="sheet-handle"></div>
+    <button class="sheet-close" id="sheetClose">x</button>
+    <div id="sheetBody"></div>
+  </div>
+</div>
+
+<script>
+const EVENTS = [
+  {
+    id:1, cat:'ecomm',
+    name:'Congresso Lifestyle, Moda e Beleza ECBR',
+    shortName:'Congresso Lifestyle ECBR',
+    dateLabel:'3 mar 2026',
+    dayDisplay:'03', monthDisplay:'mar\n2026',
+    month:3,
+    venue:'Distrito Anhembi, Sao Paulo',
+    catLabel:'E-commerce e Marketplace',
+    tags:['Lifestyle','D2C','Meta Ads'],
+    focus:'Beleza dentro do contexto de lifestyle e e-commerce, incluindo marketplaces e estrategias de Meta Ads.',
+    audience:'Marcas de beleza D2C, operadores de marketplace e equipes de aquisicao digital.',
+    url:'https://eventos.ecommercebrasil.com.br/congresso-lifestyle'
+  },
+  {
+    id:2, cat:'beauty',
+    name:'Estetica in Sao Paulo 2026',
+    shortName:'Estetica in SP',
+    dateLabel:'11 a 13 abr 2026',
+    dayDisplay:'11', monthDisplay:'abr\n2026',
+    month:4,
+    venue:'Sao Paulo',
+    catLabel:'Beleza e Estetica',
+    tags:['Estetica','Bem-estar','B2B'],
+    focus:'Estetica, beleza, bem-estar e conteudo tecnico com presenca de investidores do setor.',
+    audience:'Clinicas, marcas de estetica, distribuidores e parceiros B2B.',
+    url:'https://esteticainsaopaulo.com.br'
+  },
+  {
+    id:3, cat:'beauty',
+    name:'Beauty Show 2026',
+    shortName:'Beauty Show',
+    dateLabel:'30 mai a 1 jun 2026',
+    dayDisplay:'30', monthDisplay:'mai\n2026',
+    month:5,
+    venue:'Expo Center Norte, Sao Paulo',
+    catLabel:'Beleza e Estetica',
+    tags:['Make','Nails','Sell-out'],
+    focus:'Lancamentos, make, nails, compra de produtos e contato direto com marcas no contexto de sell-out.',
+    audience:'Revendedoras, creators, profissionais de beleza e marcas com apelo sell-out.',
+    url:'https://beautyshow.com.br'
+  },
+  {
+    id:4, cat:'ecomm',
+    name:'Forum E-Commerce Brasil 2026',
+    shortName:'Forum ECB',
+    dateLabel:'28 a 30 jul 2026',
+    dayDisplay:'28', monthDisplay:'jul\n2026',
+    month:7,
+    venue:'Distrito Anhembi, Sao Paulo',
+    catLabel:'E-commerce e Marketplace',
+    tags:['Estrategia','Growth','CRM'],
+    focus:'Estrategia, inovacao e negocios no digital. Maior evento de e-commerce da America Latina.',
+    audience:'Lideres, equipes de growth, CRM, midia, operacao e partnerships.',
+    url:'https://eventos.ecommercebrasil.com.br/forum'
+  },
+  {
+    id:5, cat:'beauty',
+    name:'Estetika 2026',
+    shortName:'Estetika',
+    dateLabel:'31 jul a 2 ago 2026',
+    dayDisplay:'31', monthDisplay:'jul\n2026',
+    month:7,
+    venue:'Sao Paulo Expo',
+    catLabel:'Beleza e Estetica',
+    tags:['Feira','Congresso','180+ marcas'],
+    focus:'Feira combinada com congresso cientifico. Mais de 180 marcas de estetica e beleza presentes.',
+    audience:'Marcas, distribuidores, profissionais e oportunidades de prospeccao comercial.',
+    url:'https://congressoestetika.com.br'
+  },
+  {
+    id:6, cat:'beauty',
+    name:'Beauty Fair 2026',
+    shortName:'Beauty Fair',
+    dateLabel:'5 a 8 set 2026',
+    dayDisplay:'05', monthDisplay:'set\n2026',
+    month:9,
+    venue:'Expo Center Norte, Sao Paulo',
+    catLabel:'Beleza e Estetica',
+    tags:['Tendencias','Networking','Varejo'],
+    focus:'Grande feira de beleza com conexao entre marcas, profissionais e tendencias do setor.',
+    audience:'Industria, varejo, distribuidores e scouting de marcas.',
+    url:'https://beautyfair.com.br'
+  },
+  {
+    id:7, cat:'ingred',
+    name:'in-cosmetics Latin America 2026',
+    shortName:'in-cosmetics LATAM',
+    dateLabel:'23 a 24 set 2026',
+    dayDisplay:'23', monthDisplay:'set\n2026',
+    month:9,
+    venue:'Expo Center Norte, Sao Paulo',
+    catLabel:'Ingredientes e P&D',
+    tags:['Materias-primas','Regulatorio','P&D'],
+    focus:'Materias-primas, fragrancias, testes, laboratorio e solucoes regulatorias para a industria cosmetica.',
+    audience:'Industria, P&D, private label, sourcing e inovacao de produto.',
+    url:'https://www.in-cosmetics.com/latin-america/pt-br.html'
+  },
+  {
+    id:8, cat:'ecomm',
+    name:'Mercado Livre Experience 2026',
+    shortName:'MELI Experience',
+    dateLabel:'24 e 25 set 2026',
+    dayDisplay:'24', monthDisplay:'set\n2026',
+    month:9,
+    venue:'Sao Paulo Expo',
+    catLabel:'E-commerce e Marketplace',
+    tags:['Marketplace','Logistica','Performance'],
+    focus:'E-commerce, marketplace, logistica, ads, tecnologia e networking com o ecossistema Mercado Livre.',
+    audience:'Operadores online, equipes de marketplace, performance e aceleracao comercial.',
+    url:null
+  }
+];
+
+const MONTHS = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+let activeCat = 'all';
+let activeMonth = null;
+
+function buildRail() {
+  const rail = document.getElementById('monthRail');
+  MONTHS.forEach((m, i) => {
+    const mn = i + 1;
+    const evs = EVENTS.filter(e => e.month === mn);
+    const btn = document.createElement('button');
+    btn.className = 'month-btn' + (evs.length === 0 ? ' empty' : '');
+    btn.dataset.month = mn;
+    btn.innerHTML =
+      '<span class="month-abbr">' + m + '</span>' +
+      '<div class="month-pip-row">' +
+      evs.map(e => '<div class="pip ' + e.cat + '"></div>').join('') +
+      '</div>';
+    if (evs.length > 0) {
+      btn.addEventListener('click', function() { toggleMonth(mn, btn); });
+    }
+    rail.appendChild(btn);
+  });
+}
+
+function toggleMonth(mn, btn) {
+  var allBtns = document.querySelectorAll('.month-btn');
+  if (activeMonth === mn) {
+    activeMonth = null;
+    allBtns.forEach(function(b) { b.classList.remove('active'); });
+  } else {
+    activeMonth = mn;
+    allBtns.forEach(function(b) { b.classList.remove('active'); });
+    btn.classList.add('active');
+  }
+  renderGrid();
+}
+
+document.querySelectorAll('.flt').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    document.querySelectorAll('.flt').forEach(function(b) { b.classList.remove('active'); });
+    btn.classList.add('active');
+    activeCat = btn.dataset.cat;
+    renderGrid();
+  });
+});
+
+function getFiltered() {
+  return EVENTS.filter(function(e) {
+    var catOk = activeCat === 'all' || e.cat === activeCat;
+    var monthOk = activeMonth === null || e.month === activeMonth;
+    return catOk && monthOk;
+  });
+}
+
+function renderGrid() {
+  var grid = document.getElementById('eventsGrid');
+  var count = document.getElementById('gridCount');
+  var empty = document.getElementById('emptyMsg');
+  grid.innerHTML = '';
+  var list = getFiltered();
+  count.textContent = list.length + ' evento' + (list.length !== 1 ? 's' : '');
+  if (list.length === 0) { empty.style.display = 'block'; return; }
+  empty.style.display = 'none';
+  list.forEach(function(ev, i) {
+    var card = document.createElement('div');
+    card.className = 'ecard ' + ev.cat;
+    card.innerHTML =
+      '<div class="card-date-block">' +
+        '<span class="card-day">' + ev.dayDisplay + '</span>' +
+        '<span class="card-month-year">' + ev.monthDisplay + '</span>' +
+      '</div>' +
+      '<h2 class="card-name">' + ev.shortName + '</h2>' +
+      '<div class="card-venue-line"><div class="venue-dot"></div><span>' + ev.venue + '</span></div>' +
+      '<div class="card-tags">' + ev.tags.map(function(t){ return '<span class="ctag">' + t + '</span>'; }).join('') + '</div>' +
+      '<span class="card-hint">ver mais</span>';
+    card.addEventListener('click', function() { openSheet(ev); });
+    grid.appendChild(card);
+    setTimeout(function() { card.classList.add('in'); }, i * 55 + 30);
+  });
+}
+
+function openSheet(ev) {
+  var body = document.getElementById('sheetBody');
+  body.className = ev.cat;
+  body.innerHTML =
+    '<div class="sheet-cat">' + ev.catLabel + '</div>' +
+    '<h2 class="sheet-title">' + ev.name + '</h2>' +
+    '<div class="sheet-date">' + ev.dateLabel + '</div>' +
+    '<div class="sheet-venue">' + ev.venue + '</div>' +
+    '<div class="info-block"><div class="info-lbl">Foco principal</div><p class="info-txt">' + ev.focus + '</p></div>' +
+    '<div class="info-block"><div class="info-lbl">Mais util para</div><p class="info-txt">' + ev.audience + '</p></div>' +
+    (ev.url ? '<a class="sheet-cta" href="' + ev.url + '" target="_blank" rel="noopener">Acessar site oficial</a>' : '');
+  document.getElementById('overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+document.getElementById('sheetClose').addEventListener('click', closeSheet);
+document.getElementById('overlay').addEventListener('click', function(e) {
+  if (e.target === document.getElementById('overlay')) closeSheet();
+});
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeSheet(); });
+
+function closeSheet() {
+  document.getElementById('overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+buildRail();
+renderGrid();
+</script>
+</body>
+</html>
